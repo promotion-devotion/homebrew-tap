@@ -20,7 +20,7 @@ fi
 
 if command -v apt-get >/dev/null 2>&1 && command -v dpkg >/dev/null 2>&1; then
   TMP_DEB="$(mktemp --suffix=.deb)"
-  URL="https://github.com/$REPO/releases/download/$TAG/PromotionDevotion-$VERSION-linux-$TARGET_ARCH.deb"
+  URL="https://github.com/$REPO/releases/download/$TAG/Promotion-Devotion-$VERSION-linux-$TARGET_ARCH.deb"
   echo "Downloading $URL..."
   curl -fL "$URL" -o "$TMP_DEB"
   sudo apt-get install -y "$TMP_DEB"
@@ -31,8 +31,8 @@ fi
 
 INSTALL_DIR="${HOME}/.local/bin"
 mkdir -p "$INSTALL_DIR"
-APPIMAGE_PATH="$INSTALL_DIR/PromotionDevotion.AppImage"
-URL="https://github.com/$REPO/releases/download/$TAG/PromotionDevotion-$VERSION-linux-$TARGET_ARCH.AppImage"
+APPIMAGE_PATH="$INSTALL_DIR/Promotion-Devotion.AppImage"
+URL="https://github.com/$REPO/releases/download/$TAG/Promotion-Devotion-$VERSION-linux-$TARGET_ARCH.AppImage"
 echo "Downloading $URL..."
 curl -fL "$URL" -o "$APPIMAGE_PATH"
 chmod +x "$APPIMAGE_PATH"

@@ -4,8 +4,8 @@ $Arch = if ([System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture 
 $Release = Invoke-RestMethod -Uri "https://api.github.com/repos/$Repo/releases/latest"
 $Tag = $Release.tag_name
 $Version = $Tag.TrimStart("v")
-$Installer = Join-Path $env:TEMP "PromotionDevotion-$Version-win-$Arch.exe"
-$Url = "https://github.com/$Repo/releases/download/$Tag/PromotionDevotion-$Version-win-$Arch.exe"
+$Installer = Join-Path $env:TEMP "Promotion-Devotion-$Version-win-$Arch.exe"
+$Url = "https://github.com/$Repo/releases/download/$Tag/Promotion-Devotion-$Version-win-$Arch.exe"
 Write-Host "Downloading $Url..."
 Invoke-WebRequest -Uri $Url -OutFile $Installer
 Start-Process -Wait -FilePath $Installer
