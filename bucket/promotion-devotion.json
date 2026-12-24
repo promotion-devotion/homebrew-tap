@@ -1,0 +1,40 @@
+{
+  "version": "1.0.1",
+  "description": "Consulting engagements, time tracking, billing, and client operations desktop app",
+  "homepage": "https://www.promotiondevotion.com/download",
+  "license": "Proprietary",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.1/Promotion-Devotion-1.0.1-win-x64.exe",
+      "hash": "ecd2e69dd45c9ed4695a05cf19d7c66c3c193ca47baeeaafaff032964d868f96"
+    },
+    "arm64": {
+      "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.1/Promotion-Devotion-1.0.1-win-arm64.exe",
+      "hash": "5356195aeaa71a85a4022c82a27992c2ebf432ff89b340c10b92f4565877a8fb"
+    }
+  },
+  "installer": {
+    "script": [
+      "Start-Process -Wait -FilePath \"$dir\\$fname\" -ArgumentList \"/S\""
+    ]
+  },
+  "uninstaller": {
+    "script": [
+      "$uninstaller = \"$env:LOCALAPPDATA\\Programs\\Promotion Devotion\\Uninstall Promotion Devotion.exe\"",
+      "if (Test-Path $uninstaller) { Start-Process -Wait -FilePath $uninstaller -ArgumentList \"/S\" }"
+    ]
+  },
+  "checkver": {
+    "github": "https://github.com/promotion-devotion/homebrew-tap"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v$version/Promotion-Devotion-$version-win-x64.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v$version/Promotion-Devotion-$version-win-arm64.exe"
+      }
+    }
+  }
+}
