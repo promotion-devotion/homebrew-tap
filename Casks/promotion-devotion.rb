@@ -1,9 +1,9 @@
 cask "promotion-devotion" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.1"
-  sha256 arm:   "6a0e9babe397bcf954587c554943ed852d28796c5b603898308b90d8d649d292",
-         intel: "38807d77ca0fe9b8cb77a831ee1e954b6835eb50007a08eaca8dc977f3287399"
+  version "1.0.2"
+  sha256 arm:   "5055ac30c5975b422df175d755764625dbddfa5457b51663914a37960325b19e",
+         intel: "96dee26945bf7d96e3368994029c49e956511ac84470b04bea3847a4c528d26c"
 
   url "https://github.com/promotion-devotion/homebrew-tap/releases/download/v#{version}/Promotion-Devotion-#{version}-mac-#{arch}.dmg"
   name "Promotion Devotion"
