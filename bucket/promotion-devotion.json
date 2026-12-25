@@ -1,16 +1,16 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Consulting engagements, time tracking, billing, and client operations desktop app",
   "homepage": "https://www.promotiondevotion.com/download",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.2/Promotion-Devotion-1.0.2-win-x64.exe",
-      "hash": "ea9d61f464910392f527bc04e6316b827f00a1e9eaa3deb2560da51182e186f2"
+      "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.3/Promotion-Devotion-1.0.3-win-x64.exe",
+      "hash": "98498b89f2833eee8c32f7fc1873f152584c1da20fbc4f229f9aee256a572840"
     },
     "arm64": {
-      "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.2/Promotion-Devotion-1.0.2-win-arm64.exe",
-      "hash": "68d86bd9a85bb700d9fd02cd865faa440bbb2735fc12a9d9726e41936a1e8625"
+      "url": "https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.3/Promotion-Devotion-1.0.3-win-arm64.exe",
+      "hash": "c978a704c53958cfa414eab2d3a1ebc98dd29d71fcd58f5daf9e18345351dfb3"
     }
   },
   "installer": {
