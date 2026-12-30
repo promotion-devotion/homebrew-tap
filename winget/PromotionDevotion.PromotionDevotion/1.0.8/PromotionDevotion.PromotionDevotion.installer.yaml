@@ -1,0 +1,14 @@
+PackageIdentifier: PromotionDevotion.PromotionDevotion
+PackageVersion: 1.0.8
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.8/Promotion-Devotion-1.0.8-win-x64.exe
+    InstallerSha256: 20196EC4D96C06DEC4CC3883611D5259621D2DB13F17AA7C5F35C1BEE7273533
+  - Architecture: arm64
+    InstallerUrl: https://github.com/promotion-devotion/homebrew-tap/releases/download/v1.0.8/Promotion-Devotion-1.0.8-win-arm64.exe
+    InstallerSha256: 95D7A857DD2FB8FD2794101A894DD773EB42A78AAAA173386314AD70C89106F3
+ManifestType: installer
+ManifestVersion: 1.6.0
