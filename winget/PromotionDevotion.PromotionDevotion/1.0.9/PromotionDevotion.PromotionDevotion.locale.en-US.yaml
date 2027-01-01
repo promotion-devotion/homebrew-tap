@@ -1,0 +1,12 @@
+PackageIdentifier: PromotionDevotion.PromotionDevotion
+PackageVersion: 1.0.9
+PackageLocale: en-US
+Publisher: Promotion Devotion
+PublisherUrl: https://www.promotiondevotion.com
+PublisherSupportUrl: https://www.promotiondevotion.com/contact
+PackageName: Promotion Devotion
+PackageUrl: https://www.promotiondevotion.com/download
+License: Proprietary
+ShortDescription: Consulting engagements, time tracking, billing, and client operations desktop app.
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
